@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+.cache/
+.eslintcache
+*.tsbuildinfo
+.DS_Store
+*.local
+*.log
+.env
+.env.*
+!.env.example

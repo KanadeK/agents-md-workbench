@@ -1,0 +1,103 @@
+name: Bug report
+description: Report reproducible behavior that differs from the documented product.
+title: '[Bug]: '
+labels:
+  - bug
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a bug. AGENTS.md Workbench processes project content locally.
+        Do not paste credentials, private repository content, personal data, or an unpatched vulnerability here.
+        Security-sensitive reports must follow SECURITY.md.
+
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Preflight
+      options:
+        - label: I searched open and closed issues for the same behavior.
+          required: true
+        - label: I removed or replaced all secrets and private project content.
+          required: true
+        - label: This report is not an undisclosed security vulnerability.
+          required: true
+
+  - type: dropdown
+    id: workspace
+    attributes:
+      label: Workspace
+      description: Where did the problem occur?
+      options:
+        - Composer
+        - Linter
+        - Scope Map
+        - Navigation, theme, or language
+        - Build, tests, or documentation
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Describe the observed behavior in one or two sentences.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: Use the smallest synthetic example that reproduces the issue.
+      placeholder: |
+        1. Open the Linter.
+        2. Enter a redacted synthetic document.
+        3. Select a severity filter.
+        4. Observe the result.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: State the release, commit SHA, or demo date you tested.
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and operating system
+      placeholder: Firefox 128 on Windows 11
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Redacted evidence
+      description: Add console output, screenshots, or a minimal file only after removing private data.
+
+  - type: textarea
+    id: accessibility
+    attributes:
+      label: Accessibility impact
+      description: Mention keyboard, screen-reader, zoom, contrast, motion, or mobile impact when relevant.

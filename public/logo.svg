@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 48" role="img" aria-labelledby="title desc">
+  <title id="title">AGENTS.md Workbench logo</title>
+  <desc id="desc">A document with code brackets connected to nested guidance nodes.</desc>
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 4h28l10 10v30H4z" stroke-width="2"/>
+    <path d="M32 4v11h10" stroke-width="2"/>
+    <path d="m16 20-5 5 5 5m14-10 5 5-5 5" stroke="#16794d" stroke-width="2.5"/>
+    <path d="M23 33v5h23m0 0v-5m0 5v5" stroke="#16794d" stroke-width="2"/>
+    <circle cx="46" cy="30" r="2.5" fill="#16794d" stroke="none"/>
+    <circle cx="46" cy="46" r="2.5" fill="#16794d" stroke="none"/>
+  </g>
+  <text x="58" y="22" fill="currentColor" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" font-weight="700">AGENTS.md</text>
+  <text x="58" y="39" fill="currentColor" font-family="system-ui, sans-serif" font-size="13" letter-spacing="1.2">WORKBENCH</text>
+</svg>

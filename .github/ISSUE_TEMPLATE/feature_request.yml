@@ -1,0 +1,91 @@
+name: Feature request
+description: Propose a focused improvement that preserves local-first behavior.
+title: '[Feature]: '
+labels:
+  - enhancement
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Explain the user problem before the proposed interface.
+        Large changes, new dependencies, scoring changes, and storage changes need a clear privacy and compatibility analysis.
+
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Preflight
+      options:
+        - label: I searched existing issues and the roadmap for a related proposal.
+          required: true
+        - label: The proposal does not require uploading project content.
+          required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Product area
+      options:
+        - Composer
+        - Linter or scoring
+        - Scope Map or ZIP export
+        - Importers
+        - Storage
+        - Internationalization
+        - Accessibility or responsive design
+        - Documentation or contributor experience
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem
+      description: What cannot be done clearly or safely today, and who encounters it?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe observable behavior and a testable acceptance boundary.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Include current workarounds and why they are insufficient.
+    validations:
+      required: true
+
+  - type: textarea
+    id: privacy
+    attributes:
+      label: Privacy and security impact
+      description: Explain data flow, persistence, parsing, downloads, clipboard, or network impact.
+    validations:
+      required: true
+
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: Format and tool compatibility
+      description: Distinguish open AGENTS.md conventions, Codex-specific behavior, and Workbench heuristics where relevant.
+    validations:
+      required: true
+
+  - type: textarea
+    id: accessibility
+    attributes:
+      label: Accessibility and localization
+      description: Describe keyboard, screen-reader, mobile, motion, theme, English, and Simplified Chinese considerations.
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Add redacted sketches or examples. Do not include private repository content or live credentials.
