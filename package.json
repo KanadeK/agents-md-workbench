@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "type": "module",
   "description": "Build, lint, and visualize AGENTS.md files locally in your browser.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=22.12.0"
   },

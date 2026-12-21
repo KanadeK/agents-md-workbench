@@ -169,4 +169,4 @@ Vite 生产路径为 **/agents-md-workbench/**，用于适配 GitHub Pages。应
 
 ## License
 
-AGENTS.md Workbench 使用 [MIT License](LICENSE) 开源。直接依赖声明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+AGENTS.md Workbench 使用 [MITNC-1.0](LICENSE) 开源。直接依赖声明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

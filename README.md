@@ -170,4 +170,4 @@ Security-sensitive reports should follow [SECURITY.md](SECURITY.md), not a publi
 
 ## License
 
-AGENTS.md Workbench is available under the [MIT License](LICENSE). Direct dependency notices are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+AGENTS.md Workbench is available under the [MITNC-1.0](LICENSE). Direct dependency notices are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

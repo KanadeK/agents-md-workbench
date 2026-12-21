@@ -39,4 +39,4 @@ This file is an informational summary, not a replacement for upstream license te
 | vite                        | ^8.1.4            | MIT        |
 | vitest                      | ^4.1.10           | MIT        |
 
-The project itself is licensed under the [MIT License](LICENSE).
+The project itself is licensed under the [MITNC-1.0](LICENSE).
